@@ -1,45 +1,52 @@
-# Shivam Deshwal
+# ![Shivam Deshwal · Senior Backend Engineer · Distributed Systems & Architecture](assets/profile-design/engineering-header.svg)
 
-**Senior Backend Engineer | Distributed Systems & Architecture**
+[![Portfolio](assets/profile-design/link-portfolio.svg)](https://deshwal36.github.io/) [![LinkedIn](assets/profile-design/link-linkedin.svg)](https://www.linkedin.com/in/shivam-deshwal-ba9a6bb6/) [![Résumé](assets/profile-design/link-resume.svg)](https://deshwal36.github.io/Shivam_Deshwal_Resume.pdf)
 
-I’ve spent 8 years building backend systems. I’m most interested in how they behave under load, how they recover when a dependency fails, and how engineers diagnose those failures in production.
+I’ve spent 8 years building backend systems. I’m interested in how they behave under load, how they recover from failures, and what engineers need to diagnose them in production.
 
-[Portfolio](https://deshwal36.github.io/) · [Résumé](https://deshwal36.github.io/Shivam_Deshwal_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shivam-deshwal-ba9a6bb6/)
+## Selected engineering work
 
-## Engineering Focus
+**[Distributed systems for retail fulfilment](https://deshwal36.github.io/work/retail-supply-chain/)**  
+Tracing production failures across services that move inventory and fulfil orders.
 
-Service boundaries, event-driven workflows, SQL performance, and production reliability.
+**[Asynchronous job scheduling](https://deshwal36.github.io/work/asynchronous-job-scheduling/)**  
+Balancing batch size and parallelism against the load on shared dependencies.
 
-## Selected Engineering Work
+**[Database query performance](https://deshwal36.github.io/work/database-performance/)**  
+Using access patterns to decide where partitioning improves query performance.
 
-- [Distributed systems for retail fulfilment](https://deshwal36.github.io/work/retail-supply-chain/) — Java services for inventory movement and fulfilment, with cross-service incident investigation.
-- [Algocorn3r](https://github.com/Deshwal36/Algocorn3r) — A collection of Java and C++ algorithm implementations.
-- [Portfolio source](https://github.com/Deshwal36/Deshwal36.github.io) — The Next.js site behind my engineering case studies.
+[Portfolio source](https://github.com/Deshwal36/Deshwal36.github.io) · [Java and C++ algorithms](https://github.com/Deshwal36/Algocorn3r)
 
-## Engineering Writing
+## Engineering writing
 
-[Event-driven transaction archival](https://deshwal36.github.io/work/event-driven-archival/) explains why I moved archival off the transaction path and what that decision means for retries, duplicate delivery, and monitoring stalled work.
+> **[Event-driven transaction archival](https://deshwal36.github.io/work/event-driven-archival/)**  
+> Why move archival off the transaction path, and how do you account for retries, duplicates, and stalled work once you do?
 
-## Selected Engineering Impact
+## Engineering impact
 
-- Designed event-driven archival for a platform supporting **150,000+ transactions per day**. An asynchronous scheduler cut archival execution time by **about 60%**. [Scheduling case study](https://deshwal36.github.io/work/asynchronous-job-scheduling/)
-- Built invoicing and credit-note capabilities for a platform that handled **100,000+ monthly financial transactions** with **99.9% billing reconciliation accuracy**. [Billing case study](https://deshwal36.github.io/work/invoicing-and-credit-notes/)
-- Improved query performance by **about 35%** for the affected workload. [Database performance case study](https://deshwal36.github.io/work/database-performance/)
-- Built scheduling services supporting **1,000+ restaurants** and automated recurring work, saving **40+ engineering hours per month**. [Workforce management case study](https://deshwal36.github.io/work/workforce-management/)
+<table>
+  <tbody>
+    <tr>
+      <td><strong>150,000+</strong><br>Daily transactions on the platform</td>
+      <td><strong>~60%</strong><br>Shorter archival execution time</td>
+    </tr>
+    <tr>
+      <td><strong>99.9%</strong><br>Billing reconciliation accuracy across 100,000+ monthly transactions<br><a href="https://deshwal36.github.io/work/invoicing-and-credit-notes/">Billing case study</a></td>
+      <td><strong>~35%</strong><br>Better query performance for the affected workload</td>
+    </tr>
+    <tr>
+      <td><strong>1,000+</strong><br>Restaurants supported by scheduling services</td>
+      <td><strong>40+ hours</strong><br>Saved per month through automation<br><a href="https://deshwal36.github.io/work/workforce-management/">Workforce case study</a></td>
+    </tr>
+  </tbody>
+</table>
+
+## Technology stack
+
+![Java](assets/profile-design/tech-java.svg) ![Spring Boot](assets/profile-design/tech-spring-boot.svg) ![Kafka](assets/profile-design/tech-kafka.svg) ![PostgreSQL](assets/profile-design/tech-postgresql.svg) ![Redis](assets/profile-design/tech-redis.svg) ![Kubernetes](assets/profile-design/tech-kubernetes.svg)
+
+## Career journey
+
+Previously at Tata Consultancy Services, Mtree Software, Publicis Sapient, and Walmart Global Tech.
 
 Won the TCS Hackathon in 2019.
-
-## Technology Stack
-
-- **Backend** — Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, Apache Kafka
-- **Data** — SQL, PostgreSQL, MySQL, SQL Server, Redis
-- **Production** — Docker, Kubernetes, Jenkins, Dynatrace
-
-## Professional Experience
-
-| Company | Designation | Engineering domain |
-| --- | --- | --- |
-| Walmart Global Tech | Senior Software Engineer | Retail fulfilment and warehouse systems |
-| Publicis Sapient | Senior Associate Technology | Telecom billing and transaction processing |
-| Mtree Software | Senior Software Engineer | Workforce scheduling and operations automation |
-| Tata Consultancy Services | Systems Engineer | Capital markets trade processing and settlement |

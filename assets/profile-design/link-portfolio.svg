@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="32" viewBox="0 0 89 32" role="img" aria-label="Portfolio">
+  <rect x=".5" y=".5" width="88" height="31" rx="7" fill="#152842" stroke="#56759c"/>
+  <g transform="translate(10 9)" fill="none" stroke="#a6ccfa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="1.5" width="14" height="11" rx="2"/><path d="M0 5h14M3 3.3h.5m2 0H6"/></g>
+  <text x="32" y="20.5" font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="600" fill="#e7effb">Portfolio</text>
+</svg>

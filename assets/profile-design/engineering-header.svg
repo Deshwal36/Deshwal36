@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="236" viewBox="0 0 820 236" role="img" aria-labelledby="title desc">
+  <title id="title">Shivam Deshwal · Senior Backend Engineer</title>
+  <desc id="desc">Distributed Systems and Architecture. A navy banner with a diagram of connected services.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0b1424"/>
+      <stop offset=".58" stop-color="#111e31"/>
+      <stop offset="1" stop-color="#14253d"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#315783" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#172a43" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#6585a8" stroke-opacity=".17"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".37" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity=".32"/>
+    </linearGradient>
+    <mask id="grid-fade" maskUnits="userSpaceOnUse" x="427" y="0" width="393" height="236">
+      <rect x="427" width="393" height="236" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="frame"><rect width="820" height="236" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="820" height="236" fill="url(#background)"/>
+    <ellipse cx="671" cy="106" rx="225" ry="170" fill="url(#light)"/>
+    <rect x="427" width="393" height="236" fill="url(#grid)" mask="url(#grid-fade)"/>
+    <g fill="none" stroke="#58799e" stroke-opacity=".42">
+      <path d="M494 65H539M494 171H539M747 34H787M747 202H787"/>
+      <path d="M511 49v32m0 74v32m260-169v32m0 136v32" stroke-dasharray="2 4"/>
+      <circle cx="641" cy="118" r="95" stroke-dasharray="2 7"/>
+    </g>
+    <g fill="none" stroke="#78a8dc" stroke-width="1.5">
+      <path d="M548 118h66m54 0h68"/>
+      <path d="M641 92V69c0-6 5-11 11-11h47m-58 86v23c0 6 5 11 11 11h47" stroke-opacity=".72"/>
+      <path d="M568 118V70m179 59v35" stroke-opacity=".44" stroke-dasharray="3 5"/>
+    </g>
+    <g fill="#152741" stroke="#6789b0" stroke-width="1.3">
+      <rect x="527" y="107" width="22" height="22" rx="5"/>
+      <rect x="736" y="107" width="22" height="22" rx="5"/>
+      <rect x="699" y="47" width="22" height="22" rx="5"/>
+      <rect x="699" y="167" width="22" height="22" rx="5"/>
+      <circle cx="568" cy="65" r="4"/>
+      <circle cx="747" cy="169" r="4"/>
+    </g>
+    <rect x="614" y="91" width="54" height="54" rx="12" fill="#203c5c" stroke="#95c8ff" stroke-width="1.7"/>
+    <path d="M632 111l9-5 9 5-9 5-9-5m0 7 9 5 9-5m-18 7 9 5 9-5" fill="none" stroke="#d2e7ff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#99c8fb">
+      <circle cx="538" cy="118" r="2"/>
+      <circle cx="747" cy="118" r="2"/>
+      <circle cx="710" cy="58" r="2"/>
+      <circle cx="710" cy="178" r="2"/>
+    </g>
+    <rect x="42" y="35" width="42" height="3" rx="1.5" fill="#8fc3ff"/>
+    <g font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif">
+      <text x="40" y="99" fill="#f3f7fd" font-size="58" font-weight="700" letter-spacing="-2.5">Shivam Deshwal</text>
+      <text x="43" y="151" fill="#d7e5f8" font-size="33" font-weight="600" letter-spacing="-.6">Senior Backend Engineer</text>
+      <text x="44" y="193" fill="#a6c8ef" font-size="29" letter-spacing="-.55">Distributed Systems &amp; Architecture</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="819" height="235" rx="17.5" fill="none" stroke="#7895b8" stroke-opacity=".52"/>
+</svg>
