@@ -2,9 +2,9 @@
 
 [![Portfolio](assets/profile-design/link-portfolio.svg)](https://deshwal36.github.io/) [![LinkedIn](assets/profile-design/link-linkedin.svg)](https://www.linkedin.com/in/shivam-deshwal-ba9a6bb6/) [![Résumé](assets/profile-design/link-resume.svg)](https://deshwal36.github.io/Shivam_Deshwal_Resume.pdf)
 
-I’ve spent 8 years building and operating Java services. I focus on keeping them dependable under load and making failures easier to trace across service boundaries.
+I've spent 8 years designing, building and operating backend systems. My focus is on distributed architectures, event-driven processing, scalability and production reliability — particularly how systems behave under load, fail and recover.
 
-## Selected engineering work
+## Selected Engineering Work
 
 **[Distributed systems for retail fulfilment](https://deshwal36.github.io/work/retail-supply-chain/)**  
 Tracing production failures across services that move inventory and fulfil orders.
@@ -17,12 +17,12 @@ Using access patterns to decide where partitioning improves query performance.
 
 [Portfolio source](https://github.com/Deshwal36/Deshwal36.github.io) · [Java and C++ algorithms](https://github.com/Deshwal36/Algocorn3r)
 
-## Engineering writing
+## Engineering Writing
 
 > **[Event-driven transaction archival](https://deshwal36.github.io/work/event-driven-archival/)** · Case study  
 > Why move archival off the transaction path, and how do you account for retries, duplicates, and stalled work once you do?
 
-## Engineering impact
+## Engineering Impact
 
 <table>
   <tbody>
@@ -41,15 +41,12 @@ Using access patterns to decide where partitioning improves query performance.
   </tbody>
 </table>
 
-## Technology stack
+## Technology Stack
 
 ![Java](assets/profile-design/tech-java.svg) ![Spring Boot](assets/profile-design/tech-spring-boot.svg) ![Kafka](assets/profile-design/tech-kafka.svg) ![PostgreSQL](assets/profile-design/tech-postgresql.svg) ![Redis](assets/profile-design/tech-redis.svg) ![Kubernetes](assets/profile-design/tech-kubernetes.svg) ![Docker](assets/profile-design/tech-docker.svg) ![Azure](assets/profile-design/tech-azure.svg)
 
-## Career journey
+## Professional Journey
 
-- **2018–2022** · Tata Consultancy Services
-- **2022–2023** · Mtree Software
-- **2023–2025** · Publicis Sapient
-- **2025–2026** · Walmart Global Tech
+<p align="center"><a href="https://tech.walmart.com/content/walmart-global-tech/en_us.html"><img src="assets/profile-design/journey/walmart-global-tech.svg" width="184" height="134" alt="Walmart Global Tech, Senior Software Engineer, 2025–2026"></a> <a href="https://www.publicissapient.com/"><img src="assets/profile-design/journey/publicis-sapient.svg" width="184" height="134" alt="Publicis Sapient, Senior Associate Technology, 2023–2025"></a> <a href="https://mtree.co.in/"><img src="assets/profile-design/journey/mtree-software.svg" width="184" height="134" alt="Mtree Software, Senior Software Engineer, 2022–2023"></a> <a href="https://www.tcs.com/"><img src="assets/profile-design/journey/tata-consultancy-services.svg" width="184" height="134" alt="Tata Consultancy Services, Systems Engineer, 2018–2022"></a></p>
 
 Won the TCS Hackathon in 2019.
