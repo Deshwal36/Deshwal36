@@ -12,21 +12,31 @@ I've spent 8 years designing, building and operating backend systems. My focus i
       <td width="816">
         <strong><a href="https://deshwal36.github.io/work/retail-supply-chain/"><img src="assets/profile-design/sections/distributed-services.svg" width="18" height="18" align="absmiddle" alt=""> Distributed systems for retail fulfilment&nbsp;<sup>↗</sup></a></strong><br>
         Enhanced Java services for fulfilment and traced production failures across REST and Kafka integrations.<br>
-        <sub>Distributed systems · Production reliability</sub>
+        <em>Distributed systems · Production reliability</em>
       </td>
     </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
     <tr>
       <td width="816">
         <strong><a href="https://deshwal36.github.io/work/asynchronous-job-scheduling/"><img src="assets/profile-design/sections/job-scheduling.svg" width="18" height="18" align="absmiddle" alt=""> Asynchronous job scheduling&nbsp;<sup>↗</sup></a></strong><br>
         Designed a Java scheduler for parallel archival batches, balancing execution time against database load.<br>
-        <sub>Java concurrency · Batch processing</sub>
+        <em>Java concurrency · Batch processing</em>
       </td>
     </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
     <tr>
       <td width="816">
         <strong><a href="https://deshwal36.github.io/work/database-performance/"><img src="assets/profile-design/sections/database-performance.svg" width="18" height="18" align="absmiddle" alt=""> Database query performance&nbsp;<sup>↗</sup></a></strong><br>
         Implemented hash partitioning for a targeted workload, using query access patterns to guide the design.<br>
-        <sub>SQL performance · Partitioning</sub>
+        <em>SQL performance · Partitioning</em>
       </td>
     </tr>
   </tbody>
@@ -42,7 +52,7 @@ I've spent 8 years designing, building and operating backend systems. My focus i
       <td width="816">
         <strong><a href="https://deshwal36.github.io/work/event-driven-archival/"><img src="assets/profile-design/sections/technical-writing.svg" width="18" height="18" align="absmiddle" alt=""> Event-driven transaction archival&nbsp;<sup>↗</sup></a></strong><br>
         The trade-offs of moving archival off the transaction path, including retries, duplicate delivery and detecting stalled work.<br>
-        <sub>Case study</sub>
+        <em>Case study</em>
       </td>
     </tr>
   </tbody>
@@ -51,12 +61,12 @@ I've spent 8 years designing, building and operating backend systems. My focus i
 ## Engineering Impact
 
 <p>
-  <a href="https://deshwal36.github.io/work/event-driven-archival/"><img src="assets/profile-design/impact/transaction-volume.svg" width="252" alt="150K+ daily transactions supported by the wider transaction platform. Read the event-driven transaction archival case study."></a>
-  <a href="https://deshwal36.github.io/work/asynchronous-job-scheduling/"><img src="assets/profile-design/impact/archival-runtime.svg" width="252" alt="Approximately 60% reduction in archival execution time from the asynchronous scheduler. Read the asynchronous job scheduling case study."></a>
-  <a href="https://deshwal36.github.io/work/invoicing-and-credit-notes/"><img src="assets/profile-design/impact/billing-reconciliation.svg" width="252" alt="99.9% billing reconciliation accuracy across 100K+ monthly financial transactions. Read the invoicing and credit notes case study."></a>
-  <a href="https://deshwal36.github.io/work/database-performance/"><img src="assets/profile-design/impact/query-performance.svg" width="252" alt="Approximately 35% query performance improvement for the targeted database workload. Read the database query performance case study."></a>
-  <a href="https://deshwal36.github.io/work/workforce-management/"><img src="assets/profile-design/impact/scheduling-reach.svg" width="252" alt="1,000+ restaurants supported by workforce scheduling services. Read the workforce scheduling and automation case study."></a>
-  <a href="https://deshwal36.github.io/work/workforce-management/"><img src="assets/profile-design/impact/operations-automation.svg" width="252" alt="40+ engineering hours saved monthly through recurring task automation. Read the workforce scheduling and automation case study."></a>
+  <a href="https://deshwal36.github.io/work/event-driven-archival/"><img src="assets/profile-design/impact/transaction-volume.svg" width="268" alt="150K+ daily transactions supported by the wider transaction platform. Read the event-driven transaction archival case study."></a>
+  <a href="https://deshwal36.github.io/work/asynchronous-job-scheduling/"><img src="assets/profile-design/impact/archival-runtime.svg" width="268" alt="Approximately 60% reduction in archival execution time from the asynchronous scheduler. Read the asynchronous job scheduling case study."></a>
+  <a href="https://deshwal36.github.io/work/invoicing-and-credit-notes/"><img src="assets/profile-design/impact/billing-reconciliation.svg" width="268" alt="99.9% billing reconciliation accuracy across 100K+ monthly financial transactions. Read the invoicing and credit notes case study."></a>
+  <a href="https://deshwal36.github.io/work/database-performance/"><img src="assets/profile-design/impact/query-performance.svg" width="268" alt="Approximately 35% query performance improvement for the targeted database workload. Read the database query performance case study."></a>
+  <a href="https://deshwal36.github.io/work/workforce-management/"><img src="assets/profile-design/impact/scheduling-reach.svg" width="268" alt="1,000+ restaurants supported by workforce scheduling services. Read the workforce scheduling and automation case study."></a>
+  <a href="https://deshwal36.github.io/work/workforce-management/"><img src="assets/profile-design/impact/operations-automation.svg" width="268" alt="40+ engineering hours saved monthly through recurring task automation. Read the workforce scheduling and automation case study."></a>
 </p>
 
 ## Technology Stack
@@ -65,7 +75,7 @@ I've spent 8 years designing, building and operating backend systems. My focus i
 
 ## Professional Journey
 
-<p><a href="https://tech.walmart.com/content/walmart-global-tech/en_us.html"><img src="assets/profile-design/journey/walmart-global-tech.svg" width="184" height="134" alt="Walmart Global Tech, Senior Software Engineer, 2025–2026"></a> <a href="https://www.publicissapient.com/"><img src="assets/profile-design/journey/publicis-sapient.svg" width="184" height="134" alt="Publicis Sapient, Senior Associate Technology, 2023–2025"></a> <a href="https://mtree.co.in/"><img src="assets/profile-design/journey/mtree-software.svg" width="184" height="134" alt="Mtree Software, Senior Software Engineer, 2022–2023"></a> <a href="https://www.tcs.com/"><img src="assets/profile-design/journey/tata-consultancy-services.svg" width="184" height="134" alt="Tata Consultancy Services, Systems Engineer, 2018–2022"></a></p>
+<p><a href="https://tech.walmart.com/content/walmart-global-tech/en_us.html"><img src="assets/profile-design/journey/walmart-global-tech.svg" width="198" alt="Walmart Global Tech, Senior Software Engineer, 2025–2026"></a> <a href="https://www.publicissapient.com/"><img src="assets/profile-design/journey/publicis-sapient.svg" width="198" alt="Publicis Sapient, Senior Associate Technology, 2023–2025"></a> <a href="https://mtree.co.in/"><img src="assets/profile-design/journey/mtree-software.svg" width="198" alt="Mtree Software, Senior Software Engineer, 2022–2023"></a> <a href="https://www.tcs.com/"><img src="assets/profile-design/journey/tata-consultancy-services.svg" width="198" alt="Tata Consultancy Services, Systems Engineer, 2018–2022"></a></p>
 
 ## Achievements
 
