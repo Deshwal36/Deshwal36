@@ -1,16 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="154" viewBox="0 0 384 154" role="img" aria-labelledby="title desc">
-  <title id="title">Archival execution time</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="106" viewBox="0 0 252 106" role="img" aria-labelledby="title desc">
+  <title id="title">Archival runtime</title>
   <desc id="desc">Approximately 60% reduction in archival execution time from the asynchronous scheduler.</desc>
-  <rect x=".5" y=".5" width="383" height="153" rx="10" fill="#182338" stroke="#455e7c"/>
-  <rect x="329" y="17" width="36" height="36" rx="8" fill="#21354f" stroke="#4d6b91"/>
-  <g transform="translate(337 25) scale(.84)" fill="none" stroke="#a6ccfa" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .label { fill: #35465c; }
+    .value { fill: #182536; }
+    .context { fill: #47576b; }
+    .icon { stroke: #58789f; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #161b22; stroke: #30363d; }
+      .label { fill: #bbc8d8; }
+      .value { fill: #eef3f8; }
+      .context { fill: #a7b4c4; }
+      .icon { stroke: #83a5ce; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="251" height="105" rx="9"/>
+  <g class="icon" transform="translate(220 13) scale(.69)" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
     <path d="M5 4h14l2 4H3l2-4Z M5 8v12h14V8 M10 12h4"/>
   </g>
-  <path d="M349 129l10-10m-7 0h7v7" fill="none" stroke="#9bc4f4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif">
-    <text x="19" y="37" fill="#a6c8ef" font-size="18" font-weight="600">Archival execution time</text>
-    <text x="18" y="87" fill="#f3f7fd" font-size="44" letter-spacing="-1.2" font-weight="700">~60%</text>
-    <text x="20" y="115" fill="#d4e1f2" font-size="18">Reduction from the asynchronous</text>
-    <text x="20" y="137" fill="#d4e1f2" font-size="18">archival scheduler.</text>
+    <text class="label" x="14" y="24" font-size="13.5" font-weight="600">Archival runtime</text>
+    <text class="value" x="13.5" y="59" font-size="29" letter-spacing="-.5" font-weight="700">~60%</text>
+    <text class="context" x="14" y="80" font-size="13.5">Reduction in execution time</text>
+    <text class="context" x="14" y="97" font-size="13.5">with the async archival scheduler.</text>
   </g>
 </svg>
