@@ -6,40 +6,31 @@ I've spent 8 years designing, building and operating backend systems. My focus i
 
 ## Selected Engineering Work
 
-**[Distributed systems for retail fulfilment](https://deshwal36.github.io/work/retail-supply-chain/)**  
-Tracing production failures across services that move inventory and fulfil orders.
+### [Distributed systems for retail fulfilment](https://deshwal36.github.io/work/retail-supply-chain/)
 
-**[Asynchronous job scheduling](https://deshwal36.github.io/work/asynchronous-job-scheduling/)**  
-Balancing batch size and parallelism against the load on shared dependencies.
+Enhanced Java services for fulfilment and traced production failures across REST and Kafka integrations.<br><code>Distributed&nbsp;systems</code> · <code>Production&nbsp;reliability</code>
 
-**[Database query performance](https://deshwal36.github.io/work/database-performance/)**  
-Using access patterns to decide where partitioning improves query performance.
+### [Asynchronous job scheduling](https://deshwal36.github.io/work/asynchronous-job-scheduling/)
+
+Designed a Java scheduler for parallel archival batches, balancing execution time against database load.<br><code>Java&nbsp;concurrency</code> · <code>Batch&nbsp;processing</code>
+
+### [Database query performance](https://deshwal36.github.io/work/database-performance/)
+
+Implemented hash partitioning for a targeted workload, using query access patterns to guide the design.<br><code>SQL&nbsp;performance</code> · <code>Partitioning</code>
 
 [Portfolio source](https://github.com/Deshwal36/Deshwal36.github.io) · [Java and C++ algorithms](https://github.com/Deshwal36/Algocorn3r)
 
 ## Engineering Writing
 
-> **[Event-driven transaction archival](https://deshwal36.github.io/work/event-driven-archival/)** · Case study  
-> Why move archival off the transaction path, and how do you account for retries, duplicates, and stalled work once you do?
+> **[Event-driven transaction archival](https://deshwal36.github.io/work/event-driven-archival/)** · `Case study`<br>The trade-offs of moving archival off the transaction path, including retries, duplicate delivery and detecting stalled work.
 
 ## Engineering Impact
 
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top"><h3>150,000+</h3><div>Daily transactions on the platform</div></td>
-      <td width="50%" valign="top"><h3>~60%</h3><div>Shorter archival execution time</div></td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top"><h3>99.9%</h3><div>Billing reconciliation accuracy across 100,000+ monthly transactions<br><a href="https://deshwal36.github.io/work/invoicing-and-credit-notes/">Billing case study</a></div></td>
-      <td width="50%" valign="top"><h3>~35%</h3><div>Better query performance for the affected workload</div></td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top"><h3>1,000+</h3><div>Restaurants supported by scheduling services</div></td>
-      <td width="50%" valign="top"><h3>40+ hours</h3><div>Saved per month through automation<br><a href="https://deshwal36.github.io/work/workforce-management/">Workforce case study</a></div></td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <a href="https://deshwal36.github.io/work/event-driven-archival/"><img src="assets/profile-design/impact/transaction-volume.svg" width="384" alt="150K+ daily transactions supported by the wider transaction platform. Read the event-driven transaction archival case study."></a> <a href="https://deshwal36.github.io/work/asynchronous-job-scheduling/"><img src="assets/profile-design/impact/archival-runtime.svg" width="384" alt="Approximately 60% reduction in archival execution time from the asynchronous scheduler. Read the asynchronous job scheduling case study."></a><br>
+  <a href="https://deshwal36.github.io/work/invoicing-and-credit-notes/"><img src="assets/profile-design/impact/billing-reconciliation.svg" width="384" alt="99.9% billing reconciliation accuracy across 100K+ monthly financial transactions. Read the invoicing and credit notes case study."></a> <a href="https://deshwal36.github.io/work/database-performance/"><img src="assets/profile-design/impact/query-performance.svg" width="384" alt="Approximately 35% query performance improvement for the targeted database workload. Read the database query performance case study."></a><br>
+  <a href="https://deshwal36.github.io/work/workforce-management/"><img src="assets/profile-design/impact/scheduling-reach.svg" width="384" alt="1,000+ restaurants supported by workforce scheduling services. Read the workforce scheduling and automation case study."></a> <a href="https://deshwal36.github.io/work/workforce-management/"><img src="assets/profile-design/impact/operations-automation.svg" width="384" alt="40+ engineering hours saved monthly through recurring task automation. Read the workforce scheduling and automation case study."></a>
+</p>
 
 ## Technology Stack
 
@@ -49,4 +40,6 @@ Using access patterns to decide where partitioning improves query performance.
 
 <p align="center"><a href="https://tech.walmart.com/content/walmart-global-tech/en_us.html"><img src="assets/profile-design/journey/walmart-global-tech.svg" width="184" height="134" alt="Walmart Global Tech, Senior Software Engineer, 2025–2026"></a> <a href="https://www.publicissapient.com/"><img src="assets/profile-design/journey/publicis-sapient.svg" width="184" height="134" alt="Publicis Sapient, Senior Associate Technology, 2023–2025"></a> <a href="https://mtree.co.in/"><img src="assets/profile-design/journey/mtree-software.svg" width="184" height="134" alt="Mtree Software, Senior Software Engineer, 2022–2023"></a> <a href="https://www.tcs.com/"><img src="assets/profile-design/journey/tata-consultancy-services.svg" width="184" height="134" alt="Tata Consultancy Services, Systems Engineer, 2018–2022"></a></p>
 
-Won the TCS Hackathon in 2019.
+## Achievements
+
+<img src="assets/profile-design/achievements/trophy.svg" align="absmiddle" alt="Trophy"> **TCS Hackathon Winner** — 2019.<br><img src="assets/profile-design/achievements/medal.svg" align="absmiddle" alt="Medal"> **State-Level Badminton Champion** — Uttar Pradesh, 2018.
